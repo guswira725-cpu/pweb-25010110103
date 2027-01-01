@@ -1,8 +1,8 @@
 <?php
 defined('BASEPATH') OR exit('No direct script access allowed');
 
-class Produk_model extends CI_Model
-{
+class Produk_model extends CI_Model {
+
     private $table = 'produk';
 
     public function get_all()
